@@ -493,9 +493,6 @@ nav a.active {
         font-size: 10px;
     }
 
-    .kaldirlan-buton {
-        padding: 15px 30px;
-    }
 }
 
 @media (max-width: 576px) {
@@ -519,10 +516,6 @@ nav a.active {
     .nav-buttons {
         width: 100%;
         justify-content: center;
-    }
-
-    .nav-ara-wp-btn {
-        display: none;
     }
 
     .hero {
