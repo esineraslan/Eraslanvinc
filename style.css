@@ -1,0 +1,564 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+    padding: 20px 80px;
+    background-color: #161616;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+.logo:visited {
+    color: #ffffff;
+}
+
+.logo-text .highlight {
+    color: #ffb800;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    color: #888888;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffb800;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.nav-ara-btn,
+.nav-ara-wp-btn {
+    text-decoration: none;
+    padding: 10px 16px;
+    font-weight: 800;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.nav-ara-btn {
+    background-color: #ffb800;
+    color: #000000;
+}
+
+.nav-ara-wp-btn {
+    background-color: #25d366;
+    color: #ffffff;
+}
+
+.nav-ara-btn:hover,
+.nav-ara-wp-btn:hover {
+    transform: scale(1.05);
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    min-height: calc(100vh - 85px);
+    padding: 30px 80px;
+    align-items: center;
+}
+
+.hero-content {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.subtitle-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.subtitle-line {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #ffb800;
+}
+
+.subtitle-text {
+    color: #ffb800;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 72px;
+    line-height: 1.1;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.hero-content h1 .highlight-text {
+    color: #ffb800;
+    font-weight: 800;
+}
+
+.hero-content p {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+.stats-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-item strong {
+    font-size: 36px;
+    color: #ffb800;
+    font-weight: 700;
+}
+
+.stat-item span {
+    font-size: 12px;
+    color: #666666;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* HERO SAĞ TARAF */
+.hero-visual {
+    width: 55%;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    overflow: visible;
+}
+
+.vinc-ve-buton-grubu {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: flex-end;
+}
+
+.vinc-govde {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+}
+
+.hero-call-btn,
+.hero-whatsapp-btn {
+    text-decoration: none;
+    padding: 15px 22px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 14px;
+    transition: transform 0.2s ease;
+}
+
+.hero-call-btn {
+    background-color: #ffb800;
+    color: #000000;
+}
+
+.hero-whatsapp-btn {
+    background-color: #25d366;
+    color: #ffffff;
+}
+
+.hero-call-btn:hover,
+.hero-whatsapp-btn:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 576px) {
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-whatsapp-btn {
+        display: none;
+    }
+
+    .hero-visual {
+        margin-bottom: 40px;
+    }
+}
+
+/* HİZMETLER SAYFASI */
+.services-page {
+    background: #111;
+    color: #fff;
+    padding: 70px 8%;
+}
+
+.services-header {
+    max-width: 760px;
+    margin-bottom: 70px;
+}
+
+
+.services-header span {
+    color: #ffb800;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.services-header h1 {
+    font-size: 48px;
+    margin: 14px 0;
+    line-height: 1.1;
+}
+
+.services-header p {
+    color: #aaa;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.service-row {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 90px;
+    opacity:0;
+    transform:translateY(50px);
+    transition:0.8s;
+}
+.service-row.show {
+    opacity: 1;
+    transform:translateY(0);
+}
+
+.service-row.reverse {
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.service-row.reverse .service-img {
+    order: 2;
+}
+
+.service-row.reverse .service-text {
+    order: 1;
+}
+
+.service-img {
+    overflow: hidden;
+    border-radius: 22px;
+    border: 1px solid #2a2a2a;
+}
+
+.service-img img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.service-img:hover img {
+    transform: scale(1.05);
+}
+
+.service-text span {
+    color: #ffb800;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+
+.service-text h2 {
+    font-size: 36px;
+    margin: 10px 0 18px;
+}
+
+.service-text p {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+.footer {
+    background: #0a0a0a;
+    border-top: 3px solid #ffb800;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+}
+
+.footer-content h3,
+.footer-content h4 {
+    color: #ffb800;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #b0b0b0;
+    line-height: 1.8;
+}
+
+.footer-links a,
+.footer-contact a {
+    display: block;
+    color: #b0b0b0;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #ffb800;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    header {
+        padding: 18px 40px;
+    }
+
+    .hero {
+        padding: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 56px;
+    }
+
+    .nav-ara-wp-btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 992px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo {
+        width: 100%;
+        justify-content: center;
+    }
+
+    nav {
+        order: 2;
+    }
+
+    .nav-buttons {
+        order: 3;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .hero-content {
+        width: 100%;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .subtitle-container,
+    .stats-container {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 100px;
+    }
+
+    
+}
+
+@media (max-width: 900px) {
+    .service-row,
+    .service-row.reverse {
+        grid-template-columns: 1fr;
+    }
+
+    .service-row.reverse .service-img,
+    .service-row.reverse .service-text {
+        order: unset;
+    }
+
+    .service-img img {
+        height: 320px;
+    }
+
+    .services-header h1 {
+        font-size: 36px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-main-text {
+        font-size: 18px;
+    }
+
+    .btn-sub-text {
+        font-size: 10px;
+    }
+
+    .kaldirlan-buton {
+        padding: 15px 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    header {
+        padding: 15px 18px;
+        gap: 16px;
+    }
+
+    .logo-text {
+        font-size: 16px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-ara-wp-btn {
+        display: none;
+    }
+
+    .hero {
+        padding: 35px 18px 120px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .stats-container {
+        gap: 24px;
+    }
+
+    .hero-visual {
+        margin-bottom: 150px;
+    }
+
+    .vinc-ve-buton-grubu {
+        max-width: 360px;
+    }
+    
+    .kaldirlan-buton {
+        padding: 10px 20px;
+        border-radius: 12px;
+    }
+
+    .btn-main-text {
+        font-size: 17px;
+    }
+
+    .btn-sub-text {
+        font-size: 10px;
+    }
+
+    .footer {
+        margin-top: 0;
+    }
+}
