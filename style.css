@@ -243,11 +243,6 @@ nav a.active {
     .hero-buttons {
         justify-content: center;
     }
-
-    .hero-whatsapp-btn {
-        display: none;
-    }
-
     .hero-visual {
         margin-bottom: 40px;
     }
@@ -532,15 +527,6 @@ nav a.active {
 
     .hero-visual {
         margin-bottom: 150px;
-    }
-
-    .vinc-ve-buton-grubu {
-        max-width: 360px;
-    }
-    
-    .kaldirlan-buton {
-        padding: 10px 20px;
-        border-radius: 12px;
     }
 
     .btn-main-text {
